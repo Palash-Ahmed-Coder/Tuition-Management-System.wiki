@@ -3,7 +3,7 @@
 ## **Project Title**
 
 **Tution Management System**
-<img src="images/logo.png" alt="Project Logo" width="300"/>
+<img src="(images/ProjectImage.jpeg)" alt="Project Logo" width="300">
 
 ## **Team Details**
 
