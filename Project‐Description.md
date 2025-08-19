@@ -1,7 +1,18 @@
-# **Tuition Management System**
+### **Title and Team Details**
 
-## **Team Members**
-1. Palash Ahmed (2120)
-2. Md. Imon Jahan (364)
-3. Ismail Hossain (402)
-4. Meheronnesa Rinkey (357)
+## **Project Title**
+
+**Tution Management System**
+<img src="images/logo.png" alt="Project Logo" width="300"/>
+
+## **Team Details**
+
+1. Palash Ahmed (Roll:2120)
+2. Md. Imon Jahan (Roll:364)
+3. Ismail Hossain (Roll:402)
+4. Meheronnesa Rinkey (Roll:357)
+
+Batch 50
+Department of Computer Science and Engineering
+Jahangirnagar University, Bangladesh
+
