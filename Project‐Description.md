@@ -3,7 +3,7 @@
 ## **Project Title**
 
 **Tution Management System**
-<img src="(images/ProjectImage.jpeg)" alt="Project Logo" width="300">
+<img src="(E:\4-1\SEI\SEI_Lab\MusfiqSirLab\Tuition-Management-System\Tuition-Management-System.wiki\images\ProjectImage.jpeg)" alt="Project Logo" width="300">
 
 ## **Team Details**
 
