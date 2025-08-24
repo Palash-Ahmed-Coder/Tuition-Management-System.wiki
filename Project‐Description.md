@@ -19,3 +19,8 @@ Batch 50
 Department of Computer Science and Engineering
 Jahangirnagar University, Bangladesh
 
+
+### **Overview of the project**
+
+# Tuition Management System – Student & Teacher Management Platform
+Tuition Management System is a software solution designed to streamline the management of tuition centers and coaching institutes. It helps administrators, teachers, and students by providing tools for student enrollment, class scheduling, fee tracking, teacher management, and progress monitoring. The system reduces manual work, enhances transparency, and ensures smooth communication between all stakeholders.
