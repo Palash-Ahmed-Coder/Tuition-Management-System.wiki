@@ -32,7 +32,11 @@ The Tuition Management System is a software solution designed to streamline the 
 - **Admin Dashboard**: Centralized control for managing students, teachers, and finances.  
 - **Communication Support**: Send updates, notifications, and reminders.
 
-### User Interface Overview
+### **Project Flow Screen and Flow**
+
+![Project Flow](images/Flow.png)
+
+### **User Interface Overview**
 
 ![Tuition Management System UI](images/UI.png)
 
