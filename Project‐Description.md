@@ -24,13 +24,47 @@ The Tuition Management System is a software solution designed to streamline the 
 
 ### Key Features of Tuition Management System
 
-- **Student Management**: Register students, maintain profiles, and track attendance.  
-- **Teacher Management**: Assign teachers to classes, manage schedules, and monitor performance.  
-- **Class Scheduling**: Organize classes and batches with efficient time management.  
-- **Fee Tracking**: Record payments, generate invoices, and track due fees.  
-- **Progress Monitoring**: Track academic progress and generate performance reports.  
-- **Admin Dashboard**: Centralized control for managing students, teachers, and finances.  
-- **Communication Support**: Send updates, notifications, and reminders.
+# Student Management System Documentation
+
+## Features
+
+### 1. Student Management
+   - **Functionality**: Register students, track attendance, update profiles.
+   - **Example**:
+     - A student registers with personal details (name, contact).
+     - Attendance is tracked for each class.
+   
+### 2. Teacher Management
+   - **Functionality**: Assign teachers, manage schedules, monitor performance.
+   - **Example**:
+     - Assign a teacher to a specific class (e.g., Math 101).
+     - Monitor feedback and performance reviews.
+
+### 3. Class Scheduling
+   - **Functionality**: Organize batches, set timings, ensure no conflicts.
+   - **Example**:
+     - Schedule Math classes on Monday and Wednesday from 9-10 AM.
+
+### 4. Fee Tracking
+   - **Functionality**: Record payments, generate invoices, track dues.
+   - **Example**:
+     - Student pays their fee and invoice is generated automatically.
+
+### 5. Progress Monitoring
+   - **Functionality**: Track grades, generate performance reports.
+   - **Example**:
+     - Generate a report card with grades and performance overview.
+
+### 6. Admin Dashboard
+   - **Functionality**: Centralized control for system management.
+   - **Example**:
+     - Admin can access all system data and monitor key metrics.
+
+### 7. Communication Support
+   - **Functionality**: Send updates, reminders, and notifications.
+   - **Example**:
+     - Send a reminder about upcoming exams or assignments.
+
 
 ### **Project Flow Screen and Flow**
 
