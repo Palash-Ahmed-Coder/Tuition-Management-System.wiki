@@ -13,9 +13,9 @@
 3. Ismail Hossain (Roll: 402)
 4. Meheronnesa Rinkey (Roll: 357)
 
-**Batch**: 50  
-**Department**: Computer Science and Engineering  
-**Institution**: Jahangirnagar University, Bangladesh
+Batch 50  
+Computer Science and Engineering  
+Jahangirnagar University, Bangladesh
 
 ## Overview of the Project
 
