@@ -52,7 +52,9 @@ This feature allows the sending of updates, notifications, and reminders to stud
 
 ### **Project Flow Screen and Flow**
 
+
 ![Project Flow](images/Flow.png)
+
 
 ### **User Interface Overview**
 
