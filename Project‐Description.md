@@ -64,4 +64,4 @@ This feature allows the sending of updates, notifications, and reminders to stud
 
 ![Tuition Management System UI](images/TMS_Logo.png)
 
-**Description**: The official logo for the Tuition Management System features a stylized open book topped with a graduation cap, symbolizing education and academic excellence. The bold "TMS" text, paired with the full project name in smaller font, conveys the system’s focus on efficient tuition center management. The blue and white color scheme reflects professionalism and clarity, making it a fitting emblem for the project.
+**Description**: The official logo for the Tuition Management System features a stylized open book topped with a graduation cap, symbolizing education and academic excellence. The bold "TMS" text, paired with the full project name in smaller font, conveys the system’s focus on efficient tuition center management. The blue and white color scheme reflects professionalism and clarity, making it a fitting emblem for the project.It is one of the important tuition related software.
