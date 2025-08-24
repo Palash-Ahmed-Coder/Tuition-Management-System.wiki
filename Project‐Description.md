@@ -41,3 +41,9 @@ The Tuition Management System is a software solution designed to streamline the 
 ![Tuition Management System UI](images/UI.png)
 
 **Description**: The above image showcases the user interface of the Tuition Management System. It features a clean and intuitive dashboard with a sidebar for easy navigation, a student list table for managing student records, and a form for adding new students. The design prioritizes usability, allowing administrators to efficiently manage tuition center operations with a modern and responsive layout.
+
+### **Assets**
+
+![Tuition Management System UI](images/TMS_Logo.png)
+
+**Description**: The official logo for the Tuition Management System features a stylized open book topped with a graduation cap, symbolizing education and academic excellence. The bold "TMS" text, paired with the full project name in smaller font, conveys the system’s focus on efficient tuition center management. The blue and white color scheme reflects professionalism and clarity, making it a fitting emblem for the project.
