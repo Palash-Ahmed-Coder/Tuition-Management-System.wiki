@@ -29,27 +29,26 @@ The Tuition Management System is a software solution designed to streamline the 
 ## Features
 
 ### 1. Student Management
-    This feature allows the registration and management of student profiles, including personal details and course enrollments. It also enables tracking of student attendance to monitor their participation in classes.
+This feature allows the registration and management of student profiles, including personal details and course enrollments. It also enables tracking of student attendance to monitor their participation in classes.
 
 ### 2. Teacher Management
-    This system helps assign teachers to specific classes and manage their teaching schedules. It also tracks teacher performance based on evaluations and feedback from students and peers.
+This system helps assign teachers to specific classes and manage their teaching schedules. It also tracks teacher performance based on evaluations and feedback from students and peers.
 
 ### 3. Class Scheduling
-    This feature organizes class timings, batches, and dates efficiently, ensuring that there are no conflicts in scheduling. It helps manage classroom resources and allocate them effectively.
+This feature organizes class timings, batches, and dates efficiently, ensuring that there are no conflicts in scheduling. It helps manage classroom resources and allocate them effectively.
 
 ### 4. Fee Tracking
-    The fee tracking system records payments made by students and generates corresponding invoices. It also monitors any due payments or outstanding fees, ensuring timely collection.
+The fee tracking system records payments made by students and generates corresponding invoices. It also monitors any due payments or outstanding fees, ensuring timely collection.
 
 ### 5. Progress Monitoring
-    This system tracks students' academic performance, including grades and assignments. It generates detailed reports to assess student progress and identify areas for improvement.
+This system tracks students' academic performance, including grades and assignments. It generates detailed reports to assess student progress and identify areas for improvement.
 
 ### 6. Admin Dashboard
-    The admin dashboard offers centralized control over all aspects of the system, including students, teachers, and financial data. It provides real-time insights and facilitates quick decision-making.
+The admin dashboard offers centralized control over all aspects of the system, including students, teachers, and financial data. It provides real-time insights and facilitates quick decision-making.
 
 ### 7. Communication Support
-    This feature allows the sending of updates, notifications, and reminders to students and teachers. It ensures smooth communication within the system, such as alerts for upcoming classes or assignments.
+This feature allows the sending of updates, notifications, and reminders to students and teachers. It ensures smooth communication within the system, such as alerts for upcoming classes or assignments.
 
-   
 
 ### **Project Flow Screen and Flow**
 
