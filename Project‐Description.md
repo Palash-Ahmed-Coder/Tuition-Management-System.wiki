@@ -32,7 +32,7 @@ The Tuition Management System is a software solution designed to streamline the 
 This feature allows the registration and management of student profiles, including personal details and course enrollments. It also enables tracking of student attendance to monitor their participation in classes.
 
 ### 2. Teacher Management
-This system helps assign teachers to specific classes and manage their teaching schedules. It also tracks teacher performance based on evaluations and feedback from students and peers.
+This system helps assign teachers to specific classes and manage their teaching schedules. It also tracks teacher performance based on evaluations and feedback from students and peers. It's a crucial point.
 
 ### 3. Class Scheduling
 This feature organizes class timings, batches, and dates efficiently, ensuring that there are no conflicts in scheduling. It helps manage classroom resources and allocate them effectively.
