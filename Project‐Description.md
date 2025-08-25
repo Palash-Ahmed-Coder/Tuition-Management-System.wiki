@@ -17,12 +17,12 @@ Batch 50
 Computer Science and Engineering  
 Jahangirnagar University, Bangladesh
 
-## Overview of the Project
+# Overview of the Project
 
-### Tuition Management System – Student & Teacher Management Platform
+## Tuition Management System – Student & Teacher Management Platform
 The Tuition Management System is a software solution designed to streamline the management of tuition centers and coaching institutes. It helps administrators, teachers, and students by providing tools for student enrollment, class scheduling, fee tracking, teacher management, and progress monitoring. The system reduces manual work, enhances transparency, and ensures smooth communication between all stakeholders.
 
-### Key Features of Tuition Management System
+# Key Features of Tuition Management System
 
 ## Features
 
@@ -48,19 +48,19 @@ The admin dashboard offers centralized control over all aspects of the system, i
 This feature allows the sending of updates, notifications, and reminders to students and teachers. It ensures smooth communication within the system, such as alerts for upcoming classes or assignments.
 
 
-### **Project Flow Screen and Flow**
+# **Project Flow Screen and Flow**
 
 
 ![Project Flow](images/Flow.png)
 
 
-### **User Interface Overview**
+# **User Interface Overview**
 
 ![Tuition Management System UI](images/UI.png)
 
 **Description**: The above image showcases the user interface of the Tuition Management System. It features a clean and intuitive dashboard with a sidebar for easy navigation, a student list table for managing student records, and a form for adding new students. The design prioritizes usability, allowing administrators to efficiently manage tuition center operations with a modern and responsive layout.
 
-### **Assets**
+# **Assets**
 
 ![Tuition Management System UI](images/TMS_Logo.png)
 
