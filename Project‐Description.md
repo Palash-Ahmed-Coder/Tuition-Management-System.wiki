@@ -24,8 +24,6 @@ The Tuition Management System is a software solution designed to streamline the 
 
 ### Key Features of Tuition Management System
 
-# Student Management System Documentation
-
 ## Features
 
 ### 1. Student Management
